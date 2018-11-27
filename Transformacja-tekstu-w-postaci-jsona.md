@@ -1,5 +1,4 @@
-# Transformacja tekstu w postaci Jsona
-* POST /json/
+##  POST /json/
 
   * Wymaga w body jsona z tekstem oraz transformacjami
   * Odpowiedź też w postaci jsona
