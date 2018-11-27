@@ -5,7 +5,7 @@
   * Przykładowe zapytanie:
 
     `localhost:8080/create_transformation/`
-  * Przykładowy json: 
+  * Przykładowy json w body: 
 
       `{ "name": "moja_transformacja", "transforms": ["inverse, "upper"] }`
   * Odpowiedź:
@@ -20,7 +20,7 @@
   * Przykładowe zapytanie:
 
     `localhost:8080/create_transformation/moja_transformacja`
-  * Przykładowy json: 
+  * Przykładowy json w body: 
 
       `["inverse", "numberToText", "upper"]`
   * Odpowiedź:
