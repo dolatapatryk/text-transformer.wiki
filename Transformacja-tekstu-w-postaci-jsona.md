@@ -5,7 +5,7 @@
   * Przykładowe zapytanie:
 
     `localhost:8080/json/`
-  * Przykładowy json: 
+  * Przykładowy json w body: 
 
       `{ "text": "MirEk", "transforms": ["inverse, "upper"] }`
   * Odpowiedź:
