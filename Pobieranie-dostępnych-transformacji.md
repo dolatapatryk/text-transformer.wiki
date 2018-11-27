@@ -1,6 +1,6 @@
 ## GET /options/
   * Zwraca jsona z predefiniowanymi przez nas opcjami transformacji oraz ich opisami
-  * Przykładowanie zapytanie:
+  * Zapytanie:
 
     `localhost:8080/options/`
   * Przykładowa odpowiedź:
