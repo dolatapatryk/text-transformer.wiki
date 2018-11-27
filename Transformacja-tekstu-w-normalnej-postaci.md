@@ -1,5 +1,4 @@
-# Transformacja tekstu w normalnej postaci
-* GET /{text}
+##   GET /{text}
 
   * Wymaga w path variable naszego tekstu oraz transformacji jako request param "**transforms**"
   * Odpowiedź w formacie json
@@ -9,7 +8,7 @@
   * Odpowiedź:
 
       `{ "text": "KERIM" }`
-* POST /{text}
+##   POST /{text}
 
   * Wymaga w path variable naszego tekstu oraz w transformacji w body
   * Odpowiedź jako zwykły tekst
