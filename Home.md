@@ -2,4 +2,6 @@
 
 Witajcie w wiki naszego projektu!
 
-Niedługo pojawi się tutaj diagram UML.
+Na następnych stronach odkryjesz diagram UML projektu oraz endpointy, których możesz używać odpalając nasze API.
+
+
